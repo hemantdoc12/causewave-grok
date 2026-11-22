@@ -444,6 +444,68 @@ export const WEEKLY_ISSUES: WeeklyIssue[] = [
     },
     nextIssueLabel: 'Sunday, 22 November 2026',
   },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-11-22',
+    dateLabel: 'Sunday, 22 Nov 2026',
+    path: 'weekly/impact-weekly/2026-11-22/',
+    volume: 'Vol. I',
+    number: 'No. 7',
+    headline: 'A wider CSR menu, a weaker test of results?',
+    dek: 'The MCA draft would make impact assessment voluntary. The same week offered a useful counterweight: income, ownership and school-return counts that can be revisited.',
+    excerpt:
+      'The MCA draft of 11 November would widen eligible CSR and make impact assessment voluntary. BAIF reported a baseline-to-endline income gain; ITC counted children returning to school. Neither settles causation. Both expose a claim to a later check.',
+    description:
+      'Impact Weekly Vol. I No. 7 — a wider CSR menu, a weaker test of results? MCA draft, BAIF income, ITC school return. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-11-22.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-7-16-21-november-2026-activity-7530124510835126272-2-Gh',
+    highlights: [
+      'MCA draft dated 11 Nov: impact assessment would become voluntary; comments until 11 Dec. Proposed rules, not operative law.',
+      'BAIF Krushi Sankalp: officer-reported household income ₹75,760 to ₹1 lakh (35%), women’s FPO shareholding 8.6% to 55.4%. Baseline-endline, not a comparison group.',
+      'ITC told BW Businessworld that 125 Supplementary Learning Centres helped mainstream 4,030 out-of-school children in FY2025-26 — company-reported.',
+      'Supreme Court asked NHAI to consider CSR-backed cattle shelters near toll plazas; NHAI’s ₹5,000 crore is an estimate, not an allocation. Listed for January.',
+      'PNB Housing Finance contributed ₹10 crore to PM CARES — company-reported actual contribution, unlike NHAI’s contested estimate.',
+      'J&K Bank’s HRIDHAAN identified 34 Baramulla children for cardiac care; Muthoot announced ₹30 lakh of medicines for 100 Kerala liver patients. Pathways, not recoveries.',
+    ],
+    quote: {
+      text: 'The phase 2 will concentrate on institutional strengthening, productivity enhancement, enterprise development, value addition and improved access to markets and services across Maharashtra and Karnataka.',
+      attribution: 'Bharat Kakade, BAIF President; The Times of India, 14 Nov',
+    },
+    nextIssueLabel: 'Sunday, 29 November 2026',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-11-22',
+    dateLabel: 'Sunday, 22 Nov 2026',
+    path: 'weekly/ai-health-weekly/2026-11-22/',
+    volume: 'Vol. I',
+    number: 'No. 7',
+    headline: 'The week measurement became the bottleneck',
+    dek: 'Washington promised to pay for AI by results; an experiment showed supervisors cannot see a failing model; and a French scientist told Bengaluru that hospitals cannot tell whether their AI works at all.',
+    excerpt:
+      'Washington now proposes to pay for AI by results, and a randomised experiment says the watchers cannot watch. The scarce resource in clinical AI is no longer the model. It is the measurement.',
+    description:
+      'AI Health Weekly Vol. I No. 7 — the week measurement became the bottleneck. Silent-failure experiment, outcomes pay. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-11-22.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-7-16-21-november-2026-activity-7530126363672932352-Q-FI',
+    highlights: [
+      'npj Digital Medicine: 48 physicians supervised a cardiac-auscultation AI stepped from 90% reliability to zero; accuracy fell 81% to 58%, below their unassisted baseline; one in eight spontaneously noticed.',
+      'US federal clinical-AI roadmap: a “better than today” standard, staged autonomy, outcomes-based payment via ACCESS. Intent, not rulemaking.',
+      'npj Digital Medicine: 1,574 adults in mainland China, 5×2 factorial AI disclosure; high-severity conditions amplified negative responses to therapeutic AI. Stated intentions, not clinic behaviour.',
+      'OpenAI says computer-use agents now draft orders and prior authorisations at CVS Health and Cigna; Apollo’s Microsoft-built agent assembles 600 safety cases a month across 55 hospitals. Company-reported.',
+      'AMA-FSMB accountability proceedings: workgroup draft due December, vote April 2027. A meeting record, not policy.',
+      'India: Kolhapur’s Maha-Pulse wired 104 facilities into one AI command centre (state-reported); Khushi TB chatbot launched in 12 languages. Editorial: buy the instrument with the tool.',
+    ],
+    quote: {
+      text: 'AI will be judged by whether it makes medicines faster, cheaper and better — and if it does not, we have failed the AI revolution.',
+      attribution: 'Siddhartha Mukherjee, Hindustan Times Leadership Summit, 14 November',
+    },
+    nextIssueLabel: 'Sunday, 29 November 2026',
+  },
 ];
 
 export function getWeeklyTitle(id: WeeklyTitleId): WeeklyTitle {
