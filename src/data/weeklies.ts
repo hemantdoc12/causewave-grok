@@ -506,6 +506,68 @@ export const WEEKLY_ISSUES: WeeklyIssue[] = [
     },
     nextIssueLabel: 'Sunday, 29 November 2026',
   },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-11-29',
+    dateLabel: 'Sunday, 29 Nov 2026',
+    path: 'weekly/impact-weekly/2026-11-29/',
+    volume: 'Vol. I',
+    number: 'No. 8',
+    headline: 'A week of meals, listings and one completed count',
+    dek: 'Singareni put ₹61.44 crore behind school breakfast kitchens and Maharashtra’s relief fund joined the Social Stock Exchange. The week’s only complete measured chain was smaller: 567 children screened, 115 prescribed spectacles, 57 referred.',
+    excerpt:
+      'The week’s largest commitment was food: nine kitchens and four lakh students. Maharashtra’s CM Relief Fund registered on the Social Stock Exchange. The only complete measured chain was smaller — 567 screened, 115 prescribed, 57 referred — and can be checked at each link.',
+    description:
+      'Impact Weekly Vol. I No. 8 — a week of meals, listings and one completed count. Singareni kitchens, SSE listing, eye-camp chain. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-11-29.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-8-23-28-november-2026-activity-7532660449797128192-EfWH',
+    highlights: [
+      'SCCL’s ₹61.44 crore funds nine centralised breakfast kitchens under the Telangana Breakfast Scheme; four operational, five more expected. Coverage, not attendance or learning.',
+      'Maharashtra CM Relief Fund registered on the Social Stock Exchange to raise ZCZP money for expensive treatment. Registration, not funds raised.',
+      'Mars Shubh Samriddhi: USD 22.4 million for 26,500 UP mint-farming households and 400 women’s SHGs. Company supply-chain programme, not billed as CSR.',
+      'MCA draft lists eight grounds to cancel a CSR-1 agency, including fraud and diversion; comments close 11 Dec. Draft, not operative law.',
+      'L&T and Sankar Foundation screened 567 Visakhapatnam students, prescribed spectacles for 115, referred 57. Screening and referral, not restored vision.',
+      'NSE suspended the Matoshri trust’s matured ZCZP security from 20 Nov — ordinary instrument retirement, not a performance finding.',
+    ],
+    quote: {
+      text: 'The fundamental principle of CSR should be to give back to society many times over what businesses receive from it.',
+      attribution: 'Karnataka Governor Sudha Yadav, quoting J R D Tata; Lok Bhavan statement via PTI/ThePrint, 27 Nov',
+    },
+    nextIssueLabel: 'Sunday, 6 December 2026',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-11-29',
+    dateLabel: 'Sunday, 29 Nov 2026',
+    path: 'weekly/ai-health-weekly/2026-11-29/',
+    volume: 'Vol. I',
+    number: 'No. 8',
+    headline: 'The week the examiners arrived',
+    dek: 'The NHS began the largest trial yet of AI as a mammogram reader; Australia moved from teaching scribe makers the rules to enforcing them; Korea prepared its first verdicts on medical AI evidence; and OpenAI showed how quietly a privacy pledge can be revised.',
+    excerpt:
+      'Evaluation was the week’s connective tissue: a national trial, a compliance sweep, a formal assessment and a codified classification. The strongest answers arrived with criteria published in advance; the weakest were made up or revised behind closed doors.',
+    description:
+      'AI Health Weekly Vol. I No. 8 — the week the examiners arrived. EDITH trial, TGA scribes, Korea rubric unpublished. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-11-29.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-8-29-november-2026-activity-7532656296081362944-KxS5',
+    highlights: [
+      'NHS EDITH trial: recruitment begun at Cambridge, first of 30 UK sites; nearly 700,000 women over three years, AI as one of two mammogram reads. Prospective; detection without over-diagnosis is the bar.',
+      'OpenAI 19 Nov Health Privacy Notice lets connected-health ChatGPT conversations train models unless the user finds the opt-out, reversing a July never-train pledge. Vendor policy, not law.',
+      'TGA review: eight of 12 digital scribes judged likely medical devices; none then registered. Education phase over; compliance begins. Digital mental health consultation closes 7 Dec.',
+      'Korea NECA assessing 11 moratorium-era technologies; companies say the rubric is unpublished; verdicts delayed from November. One firm has already sued over a prior assessment.',
+      'FDA wrote capsule-endoscopy AI into 21 CFR 876.1540 with named special controls published in advance. Public inspection 27 Nov.',
+      'India: CATCH 2.0 opened cancer-AI grants (up to ₹50 lakh, scale-up ₹1 crore); AIIMS Delhi took BHASHINI voice prescriptions institute-wide. Announcement-level / rollout, not outcomes.',
+    ],
+    quote: {
+      text: 'Innovation is not a nice-to-have. It is the key to alleviating the burden on the NHS and making it fit for the future.',
+      attribution: 'Lord Mair, Chair, Lords Science and Technology Committee, 26 November',
+    },
+    nextIssueLabel: 'Sunday, 6 December 2026',
+  },
 ];
 
 export function getWeeklyTitle(id: WeeklyTitleId): WeeklyTitle {
