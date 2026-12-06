@@ -568,6 +568,68 @@ export const WEEKLY_ISSUES: WeeklyIssue[] = [
     },
     nextIssueLabel: 'Sunday, 6 December 2026',
   },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-12-06',
+    dateLabel: 'Sunday, 6 Dec 2026',
+    path: 'weekly/impact-weekly/2026-12-06/',
+    volume: 'Vol. I',
+    number: 'No. 9',
+    headline: 'The week the exchange answered back',
+    dek: 'FUEL asked the Social Stock Exchange for ₹50 lakh and was offered ₹15 crore. ICICI Foundation committed ₹500 crore to cancer care and research. The week’s firmest evidence came in smaller, checkable counts: 33,400 animals, each with a digital identity.',
+    excerpt:
+      'FUEL’s second Zero Coupon Zero Principal issue closed about 30 times oversubscribed. That is demand, not delivery: admissions and completions still have to be counted. The week’s most checkable figure was smaller — more than 33,400 street animals, each with a digital identity.',
+    description:
+      'Impact Weekly Vol. I No. 9 — the week the exchange answered back. FUEL 30× oversubscribed, ICICI ₹500 crore, BSES 33,400. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-12-06.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-9-30-november-5-december-activity-7535216257223168000-WmAk',
+    highlights: [
+      'FUEL’s second SSE ZCZP issue: about ₹15 crore subscribed against a ₹50 lakh target for 25 MBA places; 80% corporate. First issue ₹98.29 lakh, 40 women, no dropouts. Demand, not completions.',
+      'ICICI Foundation committed ₹500 crore to IISc for cancer care and research — 70,000 sq ft at the upcoming hospital plus an Advanced Oncology Research Centre. Buildings and equipment are delivery.',
+      'BSES Sparsh: more than 33,400 Delhi street dogs and cats sterilised, vaccinated and microchipped since February 2025. Identities that can be re-checked; population and rabies outcomes are not yet reported.',
+      'Steel Ministry asked CPSEs to work as long-term, outcome-oriented partners around plants and mines. Framing, not new audited results; SAIL meals and NMDC school remain delivery counts.',
+      'Axis Bank committed multi-year CSR grants to the Manipal Hospice & Respite Centre in Udupi (600+ patients in year one); no total figure disclosed.',
+      'MCA draft CSR amendments still open for comment until 11 December. Draft, not operative law. Bokaro Steel Plant CSR old-age-home EOI closes 7 December.',
+    ],
+    quote: {
+      text: 'We were able to raise the ₹50 lakh, and it got oversubscribed.',
+      attribution: 'Dr Ketan Deshpande, founder and chairman, FUEL, to CNBC-TV18, 1 Dec',
+    },
+    nextIssueLabel: 'Sunday, 13 December 2026',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-12-06',
+    dateLabel: 'Sunday, 6 Dec 2026',
+    path: 'weekly/ai-health-weekly/2026-12-06/',
+    volume: 'Vol. I',
+    number: 'No. 9',
+    headline: 'The week approval grew a second half',
+    dek: 'A UK government test found an AI that spots medication problems but proposes the right fix under half the time in complex cases; the FDA hired a safety nonprofit to watch cleared devices in hospitals; and a Cambridge model found every confirmed kidney cancer in a screening trial of 3,999 people.',
+    excerpt:
+      'Clearance was the starting line, not the finish. The strongest evidence came from teams testing tools on real data and from regulators building ways to watch devices in use. Against that, the US is trimming AI disclosure duties in certified health records, and the week’s most striking result rests on 13 cancers.',
+    description:
+      'AI Health Weekly Vol. I No. 9 — the week approval grew a second half. UK 46.9% fix rate, ECRI watch, 13 cancers. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-12-06.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-9-6-dec-2026-activity-7535214649630441472-KosI',
+    highlights: [
+      'UK government AI Incubator and AI Security Institute, with Oxford, Nottingham and Liverpool: LLM medication-safety system on real NHS reviews; fully correct issue-and-fix pairs in 46.9% of a complex sample. Retrospective.',
+      'ECRI says the FDA contracted it to watch AI-enabled devices in hospitals: 12 months of performance data, public dashboards, recruitment through March 2027. Bone-density software class II order lists postmarket monitoring.',
+      'Cambridge RADAR on Yorkshire Kidney Screening Trial CTs: all 13 confirmed cancers at 93.4% specificity (AUC 0.983) among 3,999 people. Small-n; modelled cost and radiation savings are simulations.',
+      'ONC HTI-5 final rule, effective 28 December, removes 14 of 60 certification criteria and scales back source-attribute and risk-management duties for predictive AI in certified records.',
+      'NIMHANS found 31 of 48 mental-health chatbots with at least one safety concern. AIIMS Delhi is adapting Google’s MedGemma for triage and dermatology; Google gave no timeline.',
+      'CATCH 2.0 cancer-AI applications close 22 December. MHRA AI Airlock phase 3 targets post-market oversight; mental-health Airlock applications close 22 January 2027.',
+    ],
+    quote: {
+      text: 'A device that performs well in premarket studies can behave differently across hospitals, patient populations, and workflows.',
+      attribution: 'Marcus Schabacker, President and CEO, ECRI, 3 December',
+    },
+    nextIssueLabel: 'Sunday, 13 December 2026',
+  },
 ];
 
 export function getWeeklyTitle(id: WeeklyTitleId): WeeklyTitle {
