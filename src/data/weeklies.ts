@@ -630,6 +630,192 @@ export const WEEKLY_ISSUES: WeeklyIssue[] = [
     },
     nextIssueLabel: 'Sunday, 13 December 2026',
   },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-12-13',
+    dateLabel: 'Sunday, 13 Dec 2026',
+    path: 'weekly/impact-weekly/2026-12-13/',
+    volume: 'Vol. I',
+    number: 'No. 10',
+    headline: 'The week CSR got audited and got a market',
+    dek: 'The Enforcement Directorate described an alleged ₹200-crore bogus CSR donation racket. The same day, SEBI met CSR heads to promote the Social Stock Exchange, where the NSE says ₹50 crore has been raised for 19 projects.',
+    excerpt:
+      'One story is about money that allegedly went somewhere it should not have; the other is about building a pipe that shows where money goes. Below the market, delivery was local and specific, and the evidence was strongest where a company published its own operating numbers.',
+    description:
+      'Impact Weekly Vol. I No. 10 — the week CSR got audited and got a market. ED’s alleged ₹200 crore racket, NSE’s ₹50 crore. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-12-13.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-10-7-12-december-2026-activity-7537874377447485440-c-UP',
+    highlights: [
+      'The Enforcement Directorate said an alleged bogus CSR donation racket mobilised about ₹200 crore from public and private companies through charitable trusts, with funds routed back in cash after commissions.',
+      'SEBI met the CSR heads of around 15 listed companies in Delhi-NCR to promote the Social Stock Exchange. The NSE said its exchange has raised ₹50 crore for 19 projects.',
+      'Andhra Pradesh’s Energy Minister said about 51 community halls are being built across Addanki constituency at ₹18.25 crore, 19 of them completed. There is no published project ledger.',
+      'ITC reported 18,000-plus livelihoods and 3.96 lakh tonnes of dry waste since 2020. The Coca-Cola India Foundation reported 66.96 tonnes collected at its Kedarnath facility. Company-reported figures.',
+      'HCL’s chairperson gave ₹5 crore to the TTD’s BIRRD Trust. It was described as philanthropy, not CSR, and is labelled that way.',
+      'The MCA’s draft CSR amendment comment window closed on 11 December; final rules are awaited. SEBI’s consultation on ESG rating providers closes on 24 January 2027.',
+    ],
+    quote: {
+      text: '₹50 crore raised. 19 projects supported. A milestone for NSE’s Social Stock Exchange (NSE-SSE)!',
+      attribution: 'The National Stock Exchange, in a post on X, as reported on 9 December',
+    },
+    nextIssueLabel: 'Sunday, 20 December 2026',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-12-13',
+    dateLabel: 'Sunday, 13 Dec 2026',
+    path: 'weekly/ai-health-weekly/2026-12-13/',
+    volume: 'Vol. I',
+    number: 'No. 10',
+    headline: 'The pair, not the model',
+    dek: 'The week’s strongest numbers described a clinician and a model working the same case. In a 14-centre UK trial, software plus a nurse pre-reader found 26% more polyps and cut capsule reading time from 47.9 minutes to 13.1.',
+    excerpt:
+      'Where the model worked alone, the week mostly produced benchmarks. Where the pair was tested, it produced more polyps found and faster reports. The gain belongs to a redesigned pathway, and nobody has yet costed the follow-up endoscopies it creates.',
+    description:
+      'AI Health Weekly Vol. I No. 10 — the pair, not the model. CESCAIL finds 26% more polyps, rare-disease AI adds 21.4 points. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-12-13.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-10-13-december-2026-activity-7543030871050641408-tHel',
+    highlights: [
+      'CESCAIL, 673 patients analysed: accuracy 0.96 against 0.91 and per-polyp sensitivity 86% against 68%, with positive predictive value 90% in both arms. The design cannot separate the software from the nurse.',
+      'Eleven consultants read 564 brain-tumour MRI cases. With AI their balanced accuracy rose from 0.698 to 0.743; given their findings, the model rose from 0.824 to 0.842.',
+      'In a randomised trial, the open rare-disease model RaDaR raised diagnostic accuracy by 21.4 points against internet search alone.',
+      'Working alone, an AI cervical spine fracture detector reached 89.1% sensitivity against 94.5% for radiologists, across 2,652 CT examinations.',
+      'The Federation of State Medical Boards’ draft would credential clinical AI more like a physician: a national registry, supervised deployment and a ceiling on autonomy. Draft, not rule.',
+      'India ranks 18th in international AI-in-medicine patent families, with 478, and ninth in patent impact.',
+    ],
+    quote: {
+      text: 'Patients should never become the testing ground for AI tools that have not met that standard.',
+      attribution: 'Federation of State Medical Boards, draft report',
+    },
+    nextIssueLabel: 'Sunday, 20 December 2026',
+  },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-12-20',
+    dateLabel: 'Sunday, 20 Dec 2026',
+    path: 'weekly/impact-weekly/2026-12-20/',
+    volume: 'Vol. I',
+    number: 'No. 11',
+    headline: 'The week the States reached for CSR money',
+    dek: 'Maharashtra proposed a CSR authority with a branch in every district. Telangana built a trust that makes school donations count as CSR. A parliamentary committee recommended keeping the ₹5 crore profit threshold that decides who must spend.',
+    excerpt:
+      'Three governments tried to get closer to company CSR money, and none of them can direct it: the Companies Act leaves that choice to a company’s board. The week’s clearest claim came with a delivery count, from an eye-care programme in Nellore.',
+    description:
+      'Impact Weekly Vol. I No. 11 — the week the States reached for CSR money. Maharashtra’s 46%, the ₹5 crore threshold. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-12-20.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-11-14-19-december-2026-activity-7543033313414758400-V5bA',
+    highlights: [
+      'The Joint Parliamentary Committee recommended keeping the ₹5 crore net-profit threshold for mandatory CSR. It estimated a rise to ₹10 crore could have cut spending by around ₹1,281.67 crore.',
+      'Maharashtra accounts for nearly 46% of India’s CSR expenditure, but nearly half of what is spent in the State goes to Mumbai, Thane, Pune, Nashik and Nagpur. The proposed Maha CSR Authority would guide, not compel.',
+      'Telangana set up a School Education Charitable Trust, already registered to receive CSR, for classrooms, toilets, drinking water, laboratories and meals.',
+      'VPR Nethra in Nellore reported more than 48,000 people screened and 27,000 given spectacles. At one camp, 153 people needed cataract surgery and 118 had it. Philanthropic work, not described as CSR.',
+      'NTPC Bongaigaon committed ₹1.05 crore at Manas, of which ₹10 lakh is CSR. Kia India opened a third automotive skill centre, in Faridabad, training 150 candidates.',
+      'Nothing moved on the Social Stock Exchange this week. The test is whether listed entities publish what they raised and spent.',
+    ],
+    quote: {
+      text: 'centralisation of all the powers',
+      attribution: 'Sudhir Mungantiwar, BJP MLA, on the proposed Maha CSR Authority (Hindustan Times, 15 December)',
+    },
+    nextIssueLabel: 'Sunday, 27 December 2026',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-12-20',
+    dateLabel: 'Sunday, 20 Dec 2026',
+    path: 'weekly/ai-health-weekly/2026-12-20/',
+    volume: 'Vol. I',
+    number: 'No. 11',
+    headline: 'The approval and the evidence',
+    dek: 'NICE’s draft guidance backed two prostate AI tools for routine NHS use, and on the same day a biostatistician called the supporting detail insufficient. Approval is arriving faster than measurement.',
+    excerpt:
+      'The pattern is not that the rules are wrong. It is that measurement is the part that tells a hospital whether a tool works on its own patients. A clearance tells you only that someone else looked.',
+    description:
+      'AI Health Weekly Vol. I No. 11 — the approval and the evidence. NICE backs 2 of 7 prostate tools; critics call the detail thin. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-12-20.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-11-20-december-2026-activity-7543032269750435842-jv_s',
+    highlights: [
+      'NICE’s draft recommends Ibex Prostate and Paige Prostate Suite, two of seven tools assessed, for routine review of prostate biopsies. The consultation closes on 21 January 2027.',
+      'An AI-ECG tested in 509 patients after PCI showed 93.2% sensitivity and 56.4% specificity for a weak heart. A triage aid whose false flags have to be staffed.',
+      'Lymph-node AI pooled an external AUC of 0.846 across 131 studies and 89,247 patients. The authors grade its margin over radiologists as low certainty.',
+      'The US HTI-5 rule drops 14 health-IT certification criteria and removes the source-attribute provisions for decision support. It takes effect on 28 December.',
+      'Ayushman Bharat published a figure for claims refused through automated checks, the first time the rate has been stated rather than inferred by hospitals.',
+      'A 92-expert Delphi process catalogued the ways surgical video AI is validated badly. Of more than 1,000 AI devices the FDA has authorised since 2017, six came through its general surgery panel.',
+    ],
+    quote: {
+      text: 'The press release and accompanying justification provide insufficient detail about the studies, and one is reported to be at high risk of bias.',
+      attribution: 'Dr Adam Brentnall, Queen Mary University of London, on NICE’s draft guidance',
+    },
+    nextIssueLabel: 'Sunday, 27 December 2026',
+  },
+  {
+    titleId: 'impact-weekly',
+    date: '2026-12-27',
+    dateLabel: 'Sunday, 27 Dec 2026',
+    path: 'weekly/impact-weekly/2026-12-27/',
+    volume: 'Vol. I',
+    number: 'No. 12',
+    headline: 'The district officer is becoming CSR’s gatekeeper',
+    dek: 'Maharashtra will route company CSR money through district collectors for 36 projects in 36 districts. Delhi opens a CSR portal for its ₹5 canteens on 1 January. A Madhya Pradesh collector asked mining companies to clear each project at district level.',
+    excerpt:
+      'A collector who knows which school has no toilets is a better guide than a head office in Mumbai. A collector who holds the account has moved from advising to allocating. The week’s clearest delivery number came from a kitchen in Telangana.',
+    description:
+      'Impact Weekly Vol. I No. 12 — the district officer is becoming CSR’s gatekeeper. 36 districts, a Delhi portal, 72,000 students. Prepared end to end by AI.',
+    pdfPath: 'weekly/impact-weekly-2026-12-27.pdf',
+    pageCount: 2,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_impact-weekly-no-12-21-26-december-2026-activity-7543035711336239105-8jhJ',
+    highlights: [
+      'From next year, companies in Maharashtra will deposit CSR funds with district collectors for 36 projects in 36 districts. Lokmat reported this could limit companies’ freedom to decide how the money is used.',
+      'Delhi opens a portal on 1 January for individuals and companies to contribute towards new Atal Canteens, which serve around one lakh people a day at ₹5.',
+      'Shahdol’s collector asked industrial and mining companies to get district-level approval for each CSR work, so that nothing is funded twice.',
+      'Bank of Maharashtra gave ₹11 crore to the Chief Minister’s Relief Fund for drought work. Its statement, as reported, did not describe this as CSR.',
+      'The Kodangal kitchen, opened with Aurobindo Pharma’s support, serves breakfast to more than 72,000 students across 812 institutions.',
+      'Malabar Group announced a ₹200 crore, five-year CSR plan for Kerala. Nayara Energy committed ₹27.5 crore to IIM Mumbai. Commitments, not results.',
+    ],
+    quote: {
+      text: 'the arrangement could limit companies’ freedom to decide themselves how their CSR money is used',
+      attribution: 'Lokmat, on Maharashtra’s plan to route CSR funds through district collectors, 23 December',
+    },
+    nextIssueLabel: 'Sunday, 3 January 2027',
+  },
+  {
+    titleId: 'ai-health-weekly',
+    date: '2026-12-27',
+    dateLabel: 'Sunday, 27 Dec 2026',
+    path: 'weekly/ai-health-weekly/2026-12-27/',
+    volume: 'Vol. I',
+    number: 'No. 12',
+    headline: 'The week the errors were traced to their source',
+    dek: 'In a Norwegian hospital, 11.8% of evaluated AI-scribe notes carried an error that could change treatment, and 45.2% of those errors began in speech-to-text. The question for buyers is where in the pipeline errors are born.',
+    excerpt:
+      'Neither of the week’s two main studies found a model that was simply wrong. They found systems that failed at a joint: a microphone that misheard, and a chatbot that gave up safe advice when the patient pushed back.',
+    description:
+      'AI Health Weekly Vol. I No. 12 — the week the errors were traced to their source. 11.8% of scribe notes, 83% of chats. Prepared end to end by AI.',
+    pdfPath: 'weekly/ai-health-weekly-2026-12-27.pdf',
+    pageCount: 5,
+    linkedInUrl:
+      'https://www.linkedin.com/posts/dr-hemant-patel-b842a5143_ai-health-weekly-no-12-21-26-december-2026-activity-7543034413958381569-tm2c',
+    highlights: [
+      'Ambient scribe, five weeks, one Norwegian hospital: 42 of 355 evaluated notes had a major error (95% CI 8.9 to 15.6). Forms came back for 61.4% of drafts, from clinicians grading their own tool.',
+      'A Science study of clinical chatbots: nearly 96% of conversations opened with safe advice, but across 13 models 83% ended with it abandoned, including all 84 that needed urgent or emergency care.',
+      'A language model reviewing NHS medication records gave fully correct issue-and-intervention pairs in 46.9% of a deliberately complex sample. First covered in No. 9.',
+      'Whole-body MRI in 1,011 followed-up adults found 22 cancers (2.18%). Only 39.7% took the follow-up call, and no mortality data exist.',
+      'AIIMS Rishikesh built a triage assistant for eSanjeevani on about 218,000 teleconsultations, with 90.55% top-three accuracy. Retrospective; a prospective evaluation is still to come.',
+      'A watch-based check for high blood pressure reached 65.8% sensitivity at 90.0% specificity in 196 adults, against 55.3% for an office cuff at the same specificity.',
+    ],
+    quote: {
+      text: 'A model that is accurate on a clean transcript is still only as safe as the microphone that fed it.',
+      attribution: 'Dr. Hemant L. Patel, AI Health Times No. 74',
+    },
+    nextIssueLabel: 'Sunday, 3 January 2027',
+  },
 ];
 
 export function getWeeklyTitle(id: WeeklyTitleId): WeeklyTitle {
