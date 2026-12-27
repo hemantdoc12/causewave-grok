@@ -65,7 +65,7 @@ const localBusinessJsonLd = {
             <div class="text-2xl mb-2">✓</div>
             <h3 class="font-semibold text-emerald-800">Message sent successfully!</h3>
             <p class="text-sm text-emerald-600 mt-1">We've received your message and will get back to you within 24 hours.</p>
-            <button onclick="document.getElementById('form-success').classList.add('hidden'); document.getElementById('contact-form').classList.remove('hidden');" class="mt-3 text-sm text-emerald-700 font-medium hover:text-emerald-900">Send another message →</button>
+            <button type="button" id="send-another" class="mt-3 text-sm text-emerald-700 font-medium hover:text-emerald-900">Send another message →</button>
           </div>
 
           <!-- Error Message (hidden by default) -->
@@ -153,11 +153,18 @@ const localBusinessJsonLd = {
             const successMsg = document.getElementById('form-success');
             const errorMsg = document.getElementById('form-error');
 
+            document.getElementById('send-another')?.addEventListener('click', () => {
+              successMsg?.classList.add('hidden');
+              form?.classList.remove('hidden');
+              form?.reset();
+            });
+
             if (form) {
               form.addEventListener('submit', async (e) => {
                 e.preventDefault();
                 submitBtn.textContent = 'Sending...';
                 submitBtn.disabled = true;
+                errorMsg?.classList.add('hidden');
 
                 try {
                   const data = new FormData(form);
