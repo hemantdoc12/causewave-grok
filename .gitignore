@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# private or third-party documents: keep local, never publish (repo is public)
+seo_results/
+reference-assets/documents/
+legacy/**/*.pdf
